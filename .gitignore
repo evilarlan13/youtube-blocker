@@ -1,0 +1,11 @@
+# Chrome/Chromium generates this cache when loading the unpacked extension
+_metadata/
+
+# Packed extension artifacts and keys
+*.crx
+*.pem
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db

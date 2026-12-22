@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "extensionPath": "/blocked.html"
+      }
+    },
+    "condition": {
+      "requestDomains": [
+        "youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "youtubekids.com",
+        "yt.be",
+        "youtubegaming.com",
+        "ytimg.com",
+        "googlevideo.com",
+        "youtubei.googleapis.com",
+        "youtube.googleapis.com",
+        "yt3.ggpht.com",
+        "yt4.ggpht.com",
+        "ytstatic.com"
+      ],
+      "resourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "youtubekids.com",
+        "yt.be",
+        "youtubegaming.com",
+        "ytimg.com",
+        "youtubei.googleapis.com",
+        "youtube.googleapis.com",
+        "yt3.ggpht.com",
+        "yt4.ggpht.com",
+        "ytstatic.com"
+      ],
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "googlevideo.com"
+      ],
+      "initiatorDomains": [
+        "youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "youtubekids.com",
+        "yt.be",
+        "youtubegaming.com",
+        "ytimg.com",
+        "googlevideo.com",
+        "youtubei.googleapis.com",
+        "youtube.googleapis.com",
+        "yt3.ggpht.com",
+        "yt4.ggpht.com",
+        "ytstatic.com"
+      ],
+      "excludedResourceTypes": [
+        "main_frame"
+      ]
+    }
+  }
+]
